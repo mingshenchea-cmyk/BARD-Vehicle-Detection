@@ -1,4 +1,4 @@
-# 🚗 BARD Vehicle Detection
+# 🚗 BARD Vehicle Detection Dataset
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/mingshen0118/bard-vehicle-detection)
